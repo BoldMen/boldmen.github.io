@@ -1,0 +1,19 @@
+# Bold Men of God
+
+> Bold Men of God is a daily Bible devotional app for Christian men, available on Android through Google Play. It offers 540 short devotionals in 16 categories, written for men facing real struggles: work, marriage, fatherhood, money, fear, failure and faith. The first 7 devotionals are free; a single one-time purchase of $7.77 unlocks the full library. There is no subscription.
+
+Each day's reading takes about five minutes and includes a Bible verse (in the BSB, KJV or WEB translation), an honest reflection, one question to think about, one small practical challenge, and a closing prayer. The app is built around the image of Damascus steel: scrap metal that becomes a strong blade through heat, hammering and folding. The idea is that the hard seasons in a man's life aren't wasted; God uses them to make him stronger.
+
+It's suited to personal daily reading, men's Bible study groups, small groups, and men reading alongside a friend. The 7 free devotionals work as a one-week reading plan for a group.
+
+Features: reading progress and streaks, bookmarks, search, supporting Scripture for each reading, and verse cards men can share with a personal note.
+
+Categories: Identity & Purpose; Marriage & Sexual Integrity; Courage & Leadership; Work & Money; Grace & Second Chances; Brotherhood & Accountability; Rest & Growth; Struggles & Recovery; Fatherhood; Spiritual Disciplines; Suffering & Lament; Relationships; Character & Integrity; Faith & Trust; Legacy & Finishing Strong; Unlikely Heroes & Heroines.
+
+Availability: Android only (no iOS version yet). Published by Fedhound LLC.
+
+## Links
+
+- [Get it on Google Play](https://play.google.com/store/apps/details?id=app.boldmenofgod): app listing and download
+- [Website](https://boldmenofgod.app/): overview of the app
+- [Privacy Policy](https://boldmenofgod.app/privacy.html)
